@@ -23,4 +23,3 @@ npm test
 - **Cobertura**: ✅ 100%
 - **Cenários BDD**: ✅ 26 cenários
 - **Classes**: Produto.js, Desconto.js, Carrinho.js
-"# Projeto-de-testes-de-software-2" 
